@@ -48,8 +48,8 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 |Parent|adds money to|Cashier|
-| 2 |Student|orders|Food Item|
+| 1 |Parent|adds money to|StudentAccount|
+| 2 |Student|makes an|Order|
 | 3 |Cashier|processes|Order|
 | 4 |Cashier|deducts amount from|Student Wallet|
 | 5 |Price Manager|updates prices of|Food Item|
@@ -67,11 +67,15 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 |Customer |Student and Parent, they can buy food and add money to their balance. |
-| 2 |Staff |Manages payments, Student balances, orders, prices |
-| 3 |Order|Represents a student's food and drink purchases.|
-| 4 |FoodItem|Represents the food and drinks available for purchase, including their prices.|
-| 5 |Wallet|Stores the student's prepaid balance and outstanding debt.|
+| 1 |Customer|Student and Parent as subclasses, they can buy food and add money to their balance or pay. |
+| 2 |Student|Subclass of Customer who buys food and holds a StudentAccount.|
+| 3 |Parent|Subclass of Customer who can access StudentAccount.|
+| 4 |Staff|Manages payments, Student balances, orders, prices |
+| 5 |Cashier|Subclass of Staff who processes orders and payments.|
+| 6 |PriceManager|Subclass of staff that manages prices.
+| 7 |Order|Represents a student's food and drink purchases.|
+| 8 |FoodItem|Represents the food and drinks available for purchase, including their prices.|
+| 9 |StudentAccount|Stores the student's personal information, balance, and transaction records.|
 
 ---
 
@@ -90,8 +94,8 @@ Represents students and parents who interact with the canteen system by purchasi
 
 | Attribute | Description |
 |---|---|
-|name |name of student |
-|Notebook |where their balance or money gets listed |
+|customer_id|unique customer identifier
+|name |name of customer |
 | | |
 | | |
 
