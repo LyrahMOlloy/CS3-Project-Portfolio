@@ -22,10 +22,15 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Class | What does it represent? | Why is it needed? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|Customer|Student and Parent as subclasses, they can buy food and add money to their balance or pay. | Avoids duplicating shared attributes (like name and ID) and actions between students and parents.|
+|Student|Subclass of Customer who buys food and holds a StudentAccount.|Tracks which specific student is placing an order and links them to their own account balance.|
+|Parent|Subclass of Customer who can access StudentAccount.|Allows parents to monitor spending, deposit prepaid funds, and settle their child's unpaid debts.|
+|Staff|Manages payments, Student balances, orders, prices |Groups common employee details and authentication while allowing divisions per job.|
+|Cashier|Subclass of Staff who processes orders and payments.|Handles transactions, balance deductions, and cash top-ups.|
+|PriceManager|Subclass of staff that manages prices.|Restricts menu price changes to authorized staff so cashiers cannot alter prices randomly.|
+|Order|Represents a student's food and drink purchases.|Groups items bought in a single transaction and calculates the exact total to deduct from the balance.|
+|FoodItem|Represents the food and drinks available for purchase, including their prices.|Keeps an organized menu of items and current prices that can be updated.|
+|StudentAccount|Stores the student's personal information, balance, and transaction records.|Safely tracks remaining prepaid funds, unpaid debt, and full history so money isn't lost or miscalculated.|
 
 #### B. Explain Your Relationships
 
