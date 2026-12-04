@@ -15,16 +15,16 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 |Student |Orders food, pays food, can pay utang or add to prepaid wallet|
-| 2 |Parent |Orders food, pays food, can pay utang or add to prepaid wallet of an existing student|
-| 3 |Cashier |Processes payments and orders |
-| 4 |Order |Contains the food and drinks that comprise the student's order along with their prices. |
-| 5 |Price Manager |Can edit prices of the food & drinks |
-| 6 |Balance/Wallet |The balance of a student. |
-| 7 |Food |The food you get from canteen |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |Student |Purchases food using their prepaid wallet and can check their balance and transaction history.|
+| 2 |Parent |Adds money to the student's prepaid wallet and pays outstanding debts.|
+| 3 |Cashier |Processes student orders, receives payments, and records transactions.|
+| 4 |Order |Contains the food and drinks purchased by a student, including their prices and total cost.|
+| 5 |Price Manager |Manages and updates the prices of canteen products.|
+| 6 |Balance/Wallet |Stores the student's available prepaid balance and tracks outstanding debt.|
+| 7 |Food|Represents food and drinks sold by the canteen, including their names and prices.|
+| 8 |Transaction|Records payments, purchases, and balance deductions.|
+| 9 |Canteen Staff|Represents authorized employees who manage the canteen system.|
+| 10 |Student Account|Stores the student's personal information, balance, and transaction records.|
 
 ### Object Evaluation
 
@@ -48,14 +48,14 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 |Parent |pays |Cashier |
-| 2 |Student |orders |Food |
-| 3 |Cashier |deducts |Balance |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 |Parent|adds money to|Cashier|
+| 2 |Student|orders|Food Item|
+| 3 |Cashier|processes|Order|
+| 4 |Cashier|deducts amount from|Student Wallet|
+| 5 |Price Manager|updates prices of|Food Item|
+| 6 |Order|records|Transaction|
+| 7 |Transaction|updates|Student Wallet|
+| 8 |Student|checks|Student Account|
 
 ---
 
@@ -69,9 +69,9 @@ Not every object needs to become a class. Choose only the objects that are impor
 |:---:|---|---|
 | 1 |Customer |Student and Parent, they can buy food and add money to their balance. |
 | 2 |Staff |Manages payments, Student balances, orders, prices |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 3 |Order|Represents a student's food and drink purchases.|
+| 4 |FoodItem|Represents the food and drinks available for purchase, including their prices.|
+| 5 |Wallet|Stores the student's prepaid balance and outstanding debt.|
 
 ---
 
@@ -84,7 +84,7 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** Customer
 
 **Purpose:**  
-______________To buy food and pays to add in the balance.____________________________________
+Represents students and parents who interact with the canteen system by purchasing food or managing prepaid balances.
 
 #### Attributes
 
@@ -145,12 +145,12 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 |Customer |Association |Staff |Customer pays, Staff deducts and receives the moeny |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 |Customer |Inheritance|Student|A Student is a type of Customer.|
+| 2 |Customer|Inheritance|Parent|A Parent is a type of Customer.|
+| 3 |CanteenStaff|Inheritance|Cashier|A Cashier is a type of CanteenStaff.|
+| 4 |CanteenStaff|Inheritance|PriceManager|	A PriceManager is a type of CanteenStaff.|
+| 5 |Student|Association|Wallet|Each student has a wallet that stores their prepaid balance.|
+| 6 |Order| Association|FoodItem|An order contains the food items purchased by a student.|
 
 ### Relationship Types
 
