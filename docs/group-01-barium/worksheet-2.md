@@ -48,10 +48,10 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 |Student |pays |order |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |Parents |adds |money |
+| 2 |Students |order |food |
+| 3 |Canteen |deducts |money |
+| 4 |Parent |adds |money |
 | 5 | | | |
 | 6 | | | |
 | 7 | | | |
@@ -84,7 +84,7 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** Customer
 
 **Purpose:**  
-__________________________________________________
+________________To buy food, and to spend money.__________________________________
 
 #### Attributes
 
@@ -108,16 +108,16 @@ __________________________________________________
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** __________Canteen staff________________________
 
 **Purpose:**  
-__________________________________________________
+___________To manage all transactions and edits prices_______________________________________
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
+|Staff ID |The ID of the staff |
 | | |
 | | |
 | | |
@@ -126,7 +126,7 @@ __________________________________________________
 
 | Method Name | What does it do? |
 |---|---|
-| | |
+|Change Price |allows staff to edit the prices of the foods |
 | | |
 | | |
 | | |
@@ -145,7 +145,7 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
+| 1 |Customer |Association |Canteen staff |Canteen Staff changes price and customers buy the food |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
