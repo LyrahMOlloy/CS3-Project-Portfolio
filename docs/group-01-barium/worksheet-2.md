@@ -108,7 +108,7 @@ __________________________________________________
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** Staff
 
 **Purpose:**  
 __________________________________________________
@@ -117,8 +117,8 @@ __________________________________________________
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
+| staff_id | Identification number of the staff member. |
+| name | Name of the staff member. |
 | | |
 | | |
 
