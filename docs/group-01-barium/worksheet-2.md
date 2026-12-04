@@ -94,7 +94,7 @@ Represents students and parents who interact with the canteen system by purchasi
 
 | Attribute | Description |
 |---|---|
-|customer_id|unique customer identifier
+|customer_id|unique customer identifier involving if customer is a parent or student.|
 |name |name of customer |
 | | |
 | | |
@@ -115,13 +115,13 @@ Represents students and parents who interact with the canteen system by purchasi
 **Class Name:** Staff
 
 **Purpose:**  
-______________To change the price____________________________________
+Manage transactions, deduct balance, manage prices
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| staff_id | Identification number of the staff member. |
+| staff_id | Identification number of the staff member, includes if they are a cashier, or a price manager. |
 | name | Name of the staff member. |
 | | |
 | | |
@@ -136,6 +136,94 @@ ______________To change the price____________________________________
 | | |
 
 ---
+
+---
+
+### Class No. 3
+
+**Class Name:** StudentAccount
+
+**Purpose:**  
+Stores the student's personal information, balance, and transaction records.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| account_id |Account ID.|
+|student_id | ID of student who owns the account. |
+|wallet |Balance of the student |
+| | |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| | |
+| | |
+| | |
+| | |
+
+---
+
+---
+
+### Class No. 3
+
+**Class Name:** Order
+
+**Purpose:**  
+Contains total prices of food items in the order.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|order_id |Order ID|
+|order_date |Date of the order |
+|totalAmt |Total of the prices of the food in the order|
+|status |Paid or not paid? |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| | |
+| | |
+| | |
+| | |
+
+---
+
+---
+
+### Class No. 3
+
+**Class Name:** FoodItem
+
+**Purpose:**  
+Contains information about the food on sale like its name and price.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|itemID |ID of the item|
+|name |Name of the item |
+|price |price of the item |
+| | |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| | |
+| | |
+| | |
+| | |
+
+---
+
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
@@ -153,8 +241,8 @@ Determine how your identified classes are related to one another.
 | 2 |Customer|Inheritance|Parent|A Parent is a type of Customer.|
 | 3 |CanteenStaff|Inheritance|Cashier|A Cashier is a type of CanteenStaff.|
 | 4 |CanteenStaff|Inheritance|PriceManager|	A PriceManager is a type of CanteenStaff.|
-| 5 |Student|Association|Wallet|Each student has a wallet that stores their prepaid balance.|
-| 6 |Order| Association|FoodItem|An order contains the food items purchased by a student.|
+| 5 |Student|Association|StudentAccount|Each student has an account that stores their data.|
+| 6 |Order|Association|FoodItem|An order contains the food items purchased by a student.|
 
 ### Relationship Types
 
