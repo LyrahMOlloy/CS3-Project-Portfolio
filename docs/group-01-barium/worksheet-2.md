@@ -21,7 +21,7 @@ If you were going to create a program for this process, what things would the pr
 | 4 |Order |Contains the food and drinks that comprise the student's order along with their prices. |
 | 5 |Price Manager |Can edit prices of the food & drinks |
 | 6 |Balance/Wallet |The balance of a student. |
-| 7 | | |
+| 7 |Food |The food you get from canteen |
 | 8 | | |
 | 9 | | |
 | 10 | | |
@@ -48,9 +48,9 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 |Student |pays |order |
-| 2 | | | |
-| 3 | | | |
+| 1 |Parent |pays |Cashier |
+| 2 |Student |orders |Food |
+| 3 |Cashier |deducts |Balance |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
@@ -84,14 +84,14 @@ Analyze the attributes and methods of each identified class.
 **Class Name:** Customer
 
 **Purpose:**  
-__________________________________________________
+______________To buy food and pays to add in the balance.____________________________________
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
+|name |name of student |
+|Notebook |where their balance or money gets listed |
 | | |
 | | |
 
@@ -111,7 +111,7 @@ __________________________________________________
 **Class Name:** Staff
 
 **Purpose:**  
-__________________________________________________
+______________To change the price____________________________________
 
 #### Attributes
 
@@ -145,7 +145,7 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
+| 1 |Customer |Association |Staff |Customer pays, Staff deducts and receives the moeny |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
