@@ -22,6 +22,7 @@ Your diagram should include:
 #### A. Explain Your Classes
 
 | Class | What does it represent? | Why is it needed? |
+|---|---|---|
 |Customer|Student and Parent as subclasses, they can buy food and add money to their balance or pay. | Avoids duplicating shared attributes (like name and ID) and actions between students and parents.|
 |Student|Subclass of Customer who buys food and holds a StudentAccount.|Tracks which specific student is placing an order and links them to their own account balance.|
 |Parent|Subclass of Customer who can access StudentAccount.|Allows parents to monitor spending, deposit prepaid funds, and settle their child's unpaid debts.|
