@@ -103,10 +103,11 @@ Represents students and parents who interact with the canteen system by purchasi
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|PlaceOrder() |Creates new order for food items |
+|ViewBalance() |Shows customer's prepaid balance |
+|AddBalance() |Adds money to customer's prepaid balance |
+|ViewOrderHistory() |Shows customer's previous orders |
+|UpdateInfo() |Updates customer's details|
 
 ---
 
@@ -130,11 +131,11 @@ Manage transactions, deduct balance, manage prices
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
-
+|ProcessOrder() |Confirms and processes a customer's order |
+|DeductBalance() |Deducts total order price from the student's account |
+|UpdatePrice() |Updates a food item's price |
+|AddFoodItem() |Adds a new food item to the menu |
+|ViewTransactions() |Shows all transactions the staff handled |
 ---
 
 ---
@@ -159,11 +160,11 @@ Stores the student's personal information, balance, and transaction records.
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
-
+|GetBalance() |Returns current balance |
+|AddFunds() |Adds funds to student's balance |
+|DeductAmount() |Deducts payment amount from student's balance |
+|CheckBalance() |Checks if the balance is enough to pay an order |
+|ViewTransactions() |Shows the transaction history of the account |
 ---
 
 ---
@@ -188,10 +189,10 @@ Contains total prices of food items in the order.
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|AddItem() |Adds a food item to the order |
+|RemoveItem() |Removes a food item from the order |
+|CalculateTotal() |Calculates total amount of food items in the order |
+|GetOrderDetails() |Shows order details: ID, date, items, and total |
 
 ---
 
@@ -217,10 +218,10 @@ Contains information about the food on sale like its name and price.
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|GetDetails() |Shows item ID, name, and price |
+|UpdatePrice() |Changes item price |
+|UpdateName() |Changes item name |
+|CheckAvailability() |Checks if item is available for sale |
 
 ---
 
