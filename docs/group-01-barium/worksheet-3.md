@@ -37,9 +37,14 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
-|  |  |
+| Customer -> Student, Parent | Inheritance. Student and Parent inherit the shared attributes and methods of Customer. |
+| Staff -> Cashier, PriceManager | Inheritance. Cashier and PriceManager inherit common employee information and methods from Staff. |
+| Student -> StudentAccount | Association. Each student has one StudentAccount that stores their balance and transaction history. |
+| Parent -> StudentAccount | Association. A parent can access their child's StudentAccount to monitor spending and add money. |
+| Cashier -> Order | Association. A cashier processes customer orders and handles their payments. |
+| Order -> FoodItem | Association. An order can contain multiple food items, and a food item can appear in multiple orders. |
+| PriceManager -> FoodItem | Association. The PriceManager updates and manages the prices of available food items. |
+| StudentAccount -> Order | Association. A StudentAccount keeps a record of multiple orders and their corresponding transactions. |
 
 #### C. Overall Design Explanation
 
