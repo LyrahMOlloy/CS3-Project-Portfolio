@@ -169,7 +169,7 @@ Stores the student's personal information, balance, and transaction records.
 
 ---
 
-### Class No. 3
+### Class No. 4
 
 **Class Name:** Order
 
@@ -198,7 +198,7 @@ Contains total prices of food items in the order.
 
 ---
 
-### Class No. 3
+### Class No. 5
 
 **Class Name:** FoodItem
 
