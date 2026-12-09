@@ -4,18 +4,7 @@
 
 ### 1. UML Class Diagram (Upload as Separate Image File)
 
-Create your UML Class Diagram using an appropriate diagramming tool.
-
-Your diagram should include:
-
-- Class names
-- Attributes
-- Methods
-- Relationships
-- Appropriate UML notation
-- Multiplicity/cardinality, where appropriate
-
----
+<img width="954" height="671" alt="worksheet3_class_diagram" src="https://github.com/user-attachments/assets/0ddfb8fc-49ee-4cd0-856b-0020379a0fe7" />
 
 ### 2. Explain Your Class Diagram
 
